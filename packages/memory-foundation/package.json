@@ -1,0 +1,37 @@
+{
+  "name": "@openclaw-community/memory-foundation",
+  "version": "0.1.0",
+  "description": "Foundational schemas, scripts, and tuning defaults for markdown-based AI agent memory systems.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=25.0.0"
+  },
+  "files": [
+    "README.md",
+    "AGENT_BUILD_GUIDE.md",
+    "schema.md",
+    "search-config.json",
+    "tuning-rationale.md",
+    "bootstrap.ts",
+    "validate-frontmatter.ts",
+    "build-entity-index.ts",
+    "priority-decay.ts",
+    "pre-commit-hook.sh"
+  ],
+  "bin": {
+    "memory-foundation-bootstrap": "./bootstrap.ts",
+    "memory-foundation-validate": "./validate-frontmatter.ts",
+    "memory-foundation-build-entity-index": "./build-entity-index.ts",
+    "memory-foundation-priority-decay": "./priority-decay.ts"
+  },
+  "scripts": {
+    "bootstrap": "tsx ./bootstrap.ts",
+    "validate": "tsx ./validate-frontmatter.ts",
+    "build:entity-index": "tsx ./build-entity-index.ts",
+    "priority:decay": "tsx ./priority-decay.ts"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  }
+}

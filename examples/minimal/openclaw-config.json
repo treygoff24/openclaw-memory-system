@@ -1,0 +1,48 @@
+{
+  "$schema": "Partial OpenClaw config — merge into your existing openclaw.json",
+  
+  "memorySearch": {
+    "provider": "voyage",
+    "model": "voyage-4-large",
+    "vectorWeight": 0.6,
+    "textWeight": 0.4,
+    "mmr": {
+      "enabled": true,
+      "lambda": 0.65
+    },
+    "temporalDecay": {
+      "enabled": true,
+      "halfLifeDays": 60
+    },
+    "maxResults": 8,
+    "minScore": 0.25,
+    "candidateMultiplier": 6
+  },
+
+  "plugins": {
+    "slots": {
+      "contextEngine": "lumen-context"
+    },
+    "entries": {
+      "lumenContext": {
+        "config": {
+          "phases": {
+            "corePort": true,
+            "dynamicAssembly": false,
+            "fullCompaction": false,
+            "compactionTakeover": false,
+            "entityScoring": false,
+            "entitySummary": false,
+            "toolChainCompression": false,
+            "memoryAwareCompaction": false,
+            "workspaceRecovery": false,
+            "taskGraphCompaction": false,
+            "relationalPinning": false,
+            "identifierBinding": false,
+            "compactionFeedback": false
+          }
+        }
+      }
+    }
+  }
+}

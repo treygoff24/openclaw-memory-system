@@ -1,0 +1,77 @@
+{
+  "entities": {
+    "alex": ["MEMORY.md", "memory/episodic/2026-03-10.md"],
+    "sam": ["MEMORY.md"],
+    "dana chen": ["memory/knowledge/people/dana-chen.md"],
+    "meridian capital": ["memory/knowledge/people/dana-chen.md"],
+    "series b": ["memory/knowledge/people/dana-chen.md"],
+    "projectalpha": ["memory/episodic/2026-03-10.md", "memory/projects/active.md"],
+    "policytracker": ["memory/projects/active.md"],
+    "memorysystem": ["memory/projects/active.md"],
+    "minimax": ["memory/episodic/2026-03-10.md", "memory/agents/minimax.md", "memory/procedures/build-protocol.md"],
+    "gpt 5.4": ["memory/episodic/2026-03-10.md"],
+    "tdd": ["memory/procedures/build-protocol.md"],
+    "codex": ["memory/procedures/build-protocol.md"],
+    "fireworks": ["memory/agents/minimax.md"],
+    "persona selection model": ["memory/writing/context-as-capability.md"],
+    "anthropic": ["memory/writing/context-as-capability.md"],
+    "psm": ["memory/writing/context-as-capability.md"],
+    "james wright": ["memory/knowledge/people/dana-chen.md"]
+  },
+  "entityDisplayNames": {
+    "alex": "Alex",
+    "sam": "Sam",
+    "dana chen": "Dana Chen",
+    "meridian capital": "Meridian Capital",
+    "series b": "Series B",
+    "projectalpha": "ProjectAlpha",
+    "policytracker": "PolicyTracker",
+    "memorysystem": "MemorySystem",
+    "minimax": "MiniMax",
+    "gpt 5.4": "GPT 5.4",
+    "tdd": "TDD",
+    "codex": "Codex",
+    "fireworks": "Fireworks",
+    "persona selection model": "Persona Selection Model",
+    "anthropic": "Anthropic",
+    "psm": "PSM",
+    "james wright": "James Wright"
+  },
+  "tags": {
+    "episodic": ["memory/episodic/2026-03-10.md"],
+    "daily": ["memory/episodic/2026-03-10.md"],
+    "person": ["memory/knowledge/people/dana-chen.md"],
+    "project": ["memory/projects/active.md"],
+    "procedure": ["memory/procedures/build-protocol.md"],
+    "software": ["memory/procedures/build-protocol.md"],
+    "agent": ["memory/agents/minimax.md"],
+    "writing": ["memory/writing/context-as-capability.md"],
+    "knowledge": ["memory/writing/context-as-capability.md"]
+  },
+  "summaries": {
+    "memory/episodic/2026-03-10.md": "Monday build day: ProjectAlpha frontend components, search tuning, and meeting prep.",
+    "memory/knowledge/people/dana-chen.md": "Investor contact at Meridian Capital, lead on potential Series B participation.",
+    "memory/projects/active.md": "Master list of active project threads.",
+    "memory/procedures/build-protocol.md": "Autonomous build protocol covering TDD, cheap-first model escalation, and zero-code-from-root rules.",
+    "memory/agents/minimax.md": "Agent profile for MiniMax M2.5 — cheap workhorse for bulk TDD and MVP execution.",
+    "memory/writing/context-as-capability.md": "Essay on how multi-agent context, memory, and identity affect AI persona quality and capability."
+  },
+  "priorities": {
+    "memory/episodic/2026-03-10.md": "normal",
+    "memory/knowledge/people/dana-chen.md": "high",
+    "memory/projects/active.md": "high",
+    "memory/procedures/build-protocol.md": "high",
+    "memory/agents/minimax.md": "normal",
+    "memory/writing/context-as-capability.md": "high"
+  },
+  "related": {
+    "memory/episodic/2026-03-10.md": ["../projects/active.md"],
+    "memory/knowledge/people/dana-chen.md": ["../projects/active.md"],
+    "memory/projects/active.md": ["../episodic/2026-03-10.md"],
+    "memory/procedures/build-protocol.md": ["subagent-playbook.md"],
+    "memory/agents/minimax.md": ["../procedures/build-protocol.md"],
+    "memory/writing/context-as-capability.md": ["../procedures/build-protocol.md"]
+  },
+  "buildTime": "2026-03-15T03:00:00.000Z",
+  "fileCount": 7
+}

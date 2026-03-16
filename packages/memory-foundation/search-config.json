@@ -1,0 +1,19 @@
+{
+  "memorySearch": {
+    "provider": "voyage",
+    "model": "voyage-4-large",
+    "vectorWeight": 0.6,
+    "textWeight": 0.4,
+    "mmr": {
+      "enabled": true,
+      "lambda": 0.65
+    },
+    "temporalDecay": {
+      "enabled": true,
+      "halfLifeDays": 60
+    },
+    "maxResults": 8,
+    "minScore": 0.25,
+    "candidateMultiplier": 6
+  }
+}

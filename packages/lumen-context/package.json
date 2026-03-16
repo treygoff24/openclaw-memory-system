@@ -1,0 +1,22 @@
+{
+  "name": "@openclaw-community/lumen-context",
+  "version": "1.0.0",
+  "description": "OpenClaw ContextEngine plugin for advanced context management",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test --import tsx __tests__/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "openclaw": "*"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.0"
+  }
+}
