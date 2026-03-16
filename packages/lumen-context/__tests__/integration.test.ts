@@ -21,7 +21,7 @@ const TEST_INDEX: EntityIndex = {
   },
   tags: {},
   summaries: {
-    'memory/knowledge/people/alex.md': 'PersonA Goff runs policy and strategy work.',
+    'memory/knowledge/people/alex.md': 'PersonA Smith runs engineering and architecture work.',
     'memory/projects/openclaw.md': 'OpenClaw is the local agent platform and runtime.',
     'memory/knowledge/entities/arcadia.md': 'Arcadia is the charter city project in Eastland.',
   },

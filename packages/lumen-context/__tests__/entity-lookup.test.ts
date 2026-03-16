@@ -63,7 +63,7 @@ describe('buildMatchers', () => {
     const re = matchers.get('alex')!;
     assert.ok(re.test('Hello PersonA today'));
     assert.ok(re.test('alex went'));
-    assert.ok(!re.test('treyal'), 'should not match inside a longer word');
+    assert.ok(!re.test('alexal'), 'should not match inside a longer word');
   });
 
   it('escapes special chars in entity keys', () => {
@@ -101,7 +101,7 @@ describe('lookupEntities', () => {
   it('returns matched file with display name', async () => {
     const index = makeIndex({
       entities: { alex: ['memory/alex.md'] },
-      entityDisplayNames: { alex: 'PersonA Goff' },
+      entityDisplayNames: { alex: 'PersonA Smith' },
       summaries: { 'memory/alex.md': 'Lead engineer at Arcadia.' },
       priorities: { 'memory/alex.md': 'high' },
     });
@@ -114,8 +114,8 @@ describe('lookupEntities', () => {
       tokenBudget: 500,
     });
     assert.equal(results.length, 1);
-    assert.ok(results[0].text.includes('PersonA Goff'));
-    assert.ok(results[0].text.includes('Chief of Staff'));
+    assert.ok(results[0].text.includes('PersonA Smith'));
+    assert.ok(results[0].text.includes('Lead engineer'));
   });
 
   it('uses entity key as display name when entityDisplayNames missing', async () => {

@@ -22,7 +22,7 @@ const TEST_INDEX: EntityIndex = {
   },
   tags: {},
   summaries: {
-    'memory/knowledge/people/alex.md': 'PersonA Goff - Chief of Staff at HPI',
+    'memory/knowledge/people/alex.md': 'PersonA Smith - Lead engineer at Arcadia Corp',
     'memory/projects/active.md': 'Active projects tracker',
   },
   priorities: {
